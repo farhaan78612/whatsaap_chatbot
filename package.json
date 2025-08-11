@@ -1,0 +1,16 @@
+{
+  "name": "venom-whatsapp-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "color-name": "^2.0.0",
+    "venom-bot": "^5.3.0"
+  }
+}
